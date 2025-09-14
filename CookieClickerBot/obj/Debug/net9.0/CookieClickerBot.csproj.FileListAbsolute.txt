@@ -18,3 +18,4 @@
 /Users/maxmccormick/RiderProjects/CookieClickerBot/CookieClickerBot/obj/Debug/net9.0/CookieClickerBot.pdb
 /Users/maxmccormick/RiderProjects/CookieClickerBot/CookieClickerBot/obj/Debug/net9.0/CookieClickerBot.genruntimeconfig.cache
 /Users/maxmccormick/RiderProjects/CookieClickerBot/CookieClickerBot/obj/Debug/net9.0/ref/CookieClickerBot.dll
+/Users/maxmccormick/RiderProjects/CookieClickerBot/CookieClickerBot/obj/Debug/net9.0/CookieClickerBot.sourcelink.json

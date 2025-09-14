@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CookieClickerBot")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06fdeebf55836e2654d5cae99dd80224058c799f")]
 [assembly: System.Reflection.AssemblyProductAttribute("CookieClickerBot")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CookieClickerBot")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
