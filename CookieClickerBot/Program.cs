@@ -16,7 +16,7 @@ List<string> upgrades = new List<string>
 var driver = new ChromeDriver();
 
 
-driver.Navigate().GoToUrl("http://[::]:8080/");
+driver.Navigate().GoToUrl("http://localhost:8000/");
 var JavaScriptExecutor = (IJavaScriptExecutor)driver;
 Thread.Sleep(3000);
 
